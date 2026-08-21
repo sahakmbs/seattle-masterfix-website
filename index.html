@@ -163,7 +163,6 @@
 
     <!-- HEADER & NAVIGATION -->
     <header class="bg-white/95 backdrop-blur-sm sticky top-0 z-40 shadow-sm transition-all duration-300" id="navbar">
-        <!-- Increased height here to accommodate larger logo -->
         <div class="container mx-auto px-4 lg:px-8 h-32 md:h-36 header-inner flex items-center justify-between">
             
             <!-- LOGO SLOT -->
@@ -253,15 +252,14 @@
                     SEATTLE MASTERFIX PRECISION CRAFTSMANSHIP
                 </div>
                 
-                <!-- Main Headline - Reduced to improve skimming -->
-                <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold uppercase mb-5 sm:mb-6 drop-shadow-lg leading-[1.1]">
+                <!-- Main Headline -->
+                <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-black uppercase mb-5 sm:mb-6 drop-shadow-lg leading-tight">
                     <span class="hero-title-line block">BUILT ON TRUST.</span>
-                    <span class="hero-title-line block">EXECUTED</span>
-                    <span class="hero-title-line hero-title-accent block text-brand-amber">WITH PRECISION.</span>
+                    <span class="hero-title-line block">EXECUTED <span class="text-brand-amber">WITH PRECISION.</span></span>
                 </h1>
                 
                 <!-- Sub-Headline -->
-                <p class="text-base sm:text-lg text-brand-light mb-4 max-w-2xl leading-relaxed">
+                <p class="text-base sm:text-lg md:text-xl text-brand-light mb-4 max-w-2xl leading-relaxed">
                     At MasterFix, we set the benchmark for high-performance contracting across King County. From full exterior transformations to meticulous interior finishes, our trade specialists deliver uncompromising quality on strict timelines—giving general contractors and property owners total job-site confidence.
                 </p>
 
@@ -276,7 +274,7 @@
                 </div>
 
                 <!-- Call-to-Action Buttons -->
-                <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 mb-8">
+                <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 mb-4">
                     <a href="#contact" class="bg-brand-amber hover:opacity-90 hover:-translate-y-1 hover:shadow-2xl text-brand-navy text-center px-8 py-4 rounded-sm font-heading font-bold tracking-widest uppercase transition-all duration-300 shadow-lg shadow-brand-amber/20">
                         GET A SCOPE ESTIMATE
                     </a>
@@ -285,18 +283,18 @@
                     </a>
                 </div>
 
-                <!-- Redesigned Trust Badges (Frosted Glass Pill) -->
-                <div class="inline-flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-8 bg-brand-slate/40 backdrop-blur-md border border-white/10 py-3 px-6 rounded text-sm font-medium text-white shadow-xl mt-4">
+                <!-- Trust Badges (Enclosed in a frosted container for perfect visibility) -->
+                <div class="inline-flex flex-col sm:flex-row items-start sm:items-center space-y-3 sm:space-y-0 sm:space-x-6 text-sm font-medium text-brand-light bg-slate-900/80 backdrop-blur-md border border-white/20 px-6 py-4 rounded-lg mt-6 shadow-xl">
                     <div class="flex items-center">
-                        <div class="flex text-brand-amber mr-3 text-sm">
+                        <div class="flex text-brand-amber mr-3 text-base">
                             <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                         </div>
-                        <span class="tracking-wide">5.0 Google Rating</span>
+                        <span class="text-white tracking-wide">5 Stars on Google Business</span>
                     </div>
-                    <span class="hidden sm:inline-block text-white/20">|</span>
+                    <span class="hidden sm:inline-block text-brand-amber/50">|</span>
                     <div class="flex items-center">
-                        <i class="fa-solid fa-users text-brand-amber mr-3 text-sm"></i>
-                        <span class="tracking-wide">80+ Happy Customers</span>
+                        <i class="fa-solid fa-users text-brand-amber mr-3 text-base"></i>
+                        <span class="text-white tracking-wide">80+ Happy Customers</span>
                     </div>
                 </div>
             </div>
@@ -308,7 +306,7 @@
         </div>
     </section>
 
-    <!-- NEW PROCESS / WHY US LAYOUT -->
+    <!-- PROCESS / WHY US LAYOUT -->
     <section class="modern-section py-16 sm:py-20 lg:py-24 relative bg-gray-50 overflow-hidden border-b border-gray-200">
         <!-- Blueprint Style Background Overlay -->
         <div class="absolute inset-0 z-0 opacity-[0.03]" style="background-image: url('https://www.transparenttextures.com/patterns/blueprint.png'); background-color: #0B2545;"></div>
@@ -319,12 +317,9 @@
                 <!-- Left Text Column -->
                 <div class="w-full lg:w-5/12 fade-in-up">
                     <p class="text-brand-amber font-heading font-bold text-xs tracking-widest uppercase mb-4">A CLEAR PATH FROM CONCEPT TO COMPLETION.</p>
-                    
-                    <!-- Resized heading for better skimming -->
-                    <h2 class="font-heading text-3xl md:text-4xl lg:text-[2.5rem] font-extrabold uppercase text-brand-navy mb-8 leading-tight">
+                    <h2 class="font-heading text-3xl sm:text-4xl lg:text-[2.75rem] font-black uppercase text-brand-navy mb-8 leading-tight">
                         MASTERFIX GUIDES YOU THROUGH THE ENTIRE BUILD-OUT PROCESS.
                     </h2>
-                    
                     <a href="#contact" class="inline-block bg-brand-amber hover:opacity-90 hover:-translate-y-1 hover:shadow-2xl text-brand-navy px-8 py-4 rounded-sm font-heading font-bold tracking-widest uppercase transition-all duration-300 shadow-lg shadow-brand-amber/20">
                         Schedule a Consultation
                     </a>
@@ -368,7 +363,7 @@
                         <div class="text-brand-amber text-4xl mb-4 transition-transform group-hover:scale-110 group-hover:origin-left">
                             <i class="fa-solid fa-clipboard-check"></i>
                         </div>
-                        <h3 class="font-heading text-lg font-bold uppercase text-brand-navy mb-3 tracking-wide">PROJECT CLOSEOUT</h3>
+                        <h3 class="font-heading text-lg font-bold uppercase text-brand-navy mb-3 tracking-wide">CLOSEOUT & OPENING SUPPORT</h3>
                         <p class="text-slate-600 text-sm leading-relaxed mb-4">Final inspections, punchlist, documentation, and support through opening day.</p>
                         <i class="fa-solid fa-arrow-right text-brand-amber text-xl group-hover:translate-x-2 transition-transform"></i>
                     </div>
@@ -378,15 +373,14 @@
         </div>
     </section>
 
-    <!-- NEW ACCORDION PORTFOLIO SECTION -->
+    <!-- ACCORDION PORTFOLIO SECTION -->
     <section id="projects" class="py-16 sm:py-20 lg:py-32 bg-brand-slate">
         <div class="container mx-auto px-4 lg:px-8">
             <div class="mb-10 sm:mb-12 fade-in-up max-w-5xl">
                 <!-- AMBER SUB-HEADER -->
                 <p class="text-brand-amber font-heading font-bold text-xs md:text-sm tracking-widest uppercase mb-4">See Our Projects by Trade</p>
-                
-                <!-- Resized header for better skimmability -->
-                <h2 class="font-heading text-3xl md:text-4xl lg:text-5xl font-extrabold text-white uppercase leading-tight mb-4 sm:mb-6">
+                <!-- WHITE HEADER -->
+                <h2 class="font-heading text-3xl sm:text-4xl lg:text-5xl font-bold text-white uppercase leading-tight mb-4 sm:mb-6">
                     WE COMBINE DECADES OF COMMERCIAL CONSTRUCTION EXPERTISE WITH A PASSION FOR CRAFTSMANSHIP.
                 </h2>
                 <p class="text-slate-300 text-sm sm:text-base max-w-2xl">Tap any trade below to open its full project gallery — real job-site photos plus what we think every property owner should know before that work begins.</p>
@@ -406,14 +400,14 @@
 
                     <!-- Desktop hover-expanded content -->
                     <div class="absolute inset-0 hidden lg:flex flex-col justify-end p-10 opacity-0 lg:group-hover:opacity-100 transition-opacity duration-700 delay-100 pointer-events-none lg:group-hover:pointer-events-auto">
-                        <h3 class="font-heading text-2xl md:text-3xl font-extrabold text-white mb-4 uppercase leading-none drop-shadow-md">PREMIUM EXTERIOR<br/>SIDING</h3>
+                        <h3 class="font-heading text-3xl md:text-4xl font-black text-white mb-4 uppercase leading-none drop-shadow-md">PREMIUM EXTERIOR<br/>SIDING</h3>
                         <p class="text-brand-light text-sm md:text-base max-w-md mb-6 leading-relaxed drop-shadow">Durable, high-performance exterior siding solutions built to withstand Pacific Northwest weather while elevating your property's aesthetic.</p>
                         <span class="text-brand-amber group-hover:text-white transition inline-flex items-center font-heading font-bold uppercase text-sm tracking-widest">View Full Gallery <i class="fa-solid fa-arrow-right ml-2"></i></span>
                     </div>
 
                     <!-- Mobile / tablet always-visible content -->
                     <div class="lg:hidden absolute inset-0 flex flex-col justify-end p-5">
-                        <h3 class="text-white font-heading text-xl font-bold uppercase mb-1 drop-shadow-md">Siding</h3>
+                        <h3 class="text-white font-heading text-xl font-black uppercase mb-1 drop-shadow-md">Siding</h3>
                         <p class="text-brand-light text-xs mb-3 leading-snug drop-shadow line-clamp-2">Durable exterior siding built for Pacific Northwest weather and lasting curb appeal.</p>
                         <span class="text-brand-amber text-xs font-heading font-bold uppercase tracking-widest inline-flex items-center">View Gallery <i class="fa-solid fa-arrow-right ml-2"></i></span>
                     </div>
@@ -429,13 +423,13 @@
                     </div>
 
                     <div class="absolute inset-0 hidden lg:flex flex-col justify-end p-10 opacity-0 lg:group-hover:opacity-100 transition-opacity duration-700 delay-100 pointer-events-none lg:group-hover:pointer-events-auto">
-                        <h3 class="font-heading text-2xl md:text-3xl font-extrabold text-white mb-4 uppercase leading-none drop-shadow-md">Custom Fencing &<br/>Perimeter Solutions</h3>
+                        <h3 class="font-heading text-3xl md:text-4xl font-black text-white mb-4 uppercase leading-none drop-shadow-md">Custom Fencing & Exterior<br/>Perimeter Solutions</h3>
                         <p class="text-brand-light text-sm md:text-base max-w-md mb-6 leading-relaxed drop-shadow">From durable wood privacy fencing to custom commercial perimeter builds, Seattle MasterFix installs high-integrity fencing systems.</p>
                         <span class="text-brand-amber group-hover:text-white transition inline-flex items-center font-heading font-bold uppercase text-sm tracking-widest">View Full Gallery <i class="fa-solid fa-arrow-right ml-2"></i></span>
                     </div>
 
                     <div class="lg:hidden absolute inset-0 flex flex-col justify-end p-5">
-                        <h3 class="text-white font-heading text-xl font-bold uppercase mb-1 drop-shadow-md">Fencing</h3>
+                        <h3 class="text-white font-heading text-xl font-black uppercase mb-1 drop-shadow-md">Fencing</h3>
                         <p class="text-brand-light text-xs mb-3 leading-snug drop-shadow line-clamp-2">High-integrity wood and commercial perimeter fencing, built to last.</p>
                         <span class="text-brand-amber text-xs font-heading font-bold uppercase tracking-widest inline-flex items-center">View Gallery <i class="fa-solid fa-arrow-right ml-2"></i></span>
                     </div>
@@ -451,13 +445,13 @@
                     </div>
 
                     <div class="absolute inset-0 hidden lg:flex flex-col justify-end p-10 opacity-0 lg:group-hover:opacity-100 transition-opacity duration-700 delay-100 pointer-events-none lg:group-hover:pointer-events-auto">
-                        <h3 class="font-heading text-2xl md:text-3xl font-extrabold text-white mb-4 uppercase leading-none drop-shadow-md">CUSTOM TILE<br/>WORK</h3>
+                        <h3 class="font-heading text-3xl md:text-4xl font-black text-white mb-4 uppercase leading-none drop-shadow-md">CUSTOM TILE<br/>WORK</h3>
                         <p class="text-brand-light text-sm md:text-base max-w-md mb-6 leading-relaxed drop-shadow">Precision tile installation for commercial and residential spaces, delivering flawless alignment and lasting durability across every surface.</p>
                         <span class="text-brand-amber group-hover:text-white transition inline-flex items-center font-heading font-bold uppercase text-sm tracking-widest">View Full Gallery <i class="fa-solid fa-arrow-right ml-2"></i></span>
                     </div>
 
                     <div class="lg:hidden absolute inset-0 flex flex-col justify-end p-5">
-                        <h3 class="text-white font-heading text-xl font-bold uppercase mb-1 drop-shadow-md">Tile</h3>
+                        <h3 class="text-white font-heading text-xl font-black uppercase mb-1 drop-shadow-md">Tile</h3>
                         <p class="text-brand-light text-xs mb-3 leading-snug drop-shadow line-clamp-2">Precision tile installs with flawless alignment and lasting durability.</p>
                         <span class="text-brand-amber text-xs font-heading font-bold uppercase tracking-widest inline-flex items-center">View Gallery <i class="fa-solid fa-arrow-right ml-2"></i></span>
                     </div>
@@ -473,13 +467,13 @@
                     </div>
 
                     <div class="absolute inset-0 hidden lg:flex flex-col justify-end p-10 opacity-0 lg:group-hover:opacity-100 transition-opacity duration-700 delay-100 pointer-events-none lg:group-hover:pointer-events-auto">
-                        <h3 class="font-heading text-2xl md:text-3xl font-extrabold text-white mb-4 uppercase leading-tight drop-shadow-md">HIGH-TRAFFIC LAMINATE<br/>FLOORING</h3>
+                        <h3 class="font-heading text-3xl md:text-4xl font-black text-white mb-4 uppercase leading-tight drop-shadow-md">HIGH-TRAFFIC LAMINATE<br/>FLOORING</h3>
                         <p class="text-brand-light text-sm md:text-base max-w-md mb-6 leading-relaxed drop-shadow">Commercial-grade laminate flooring execution, ensuring seamless transitions, durability, and a polished look for high-traffic environments.</p>
                         <span class="text-brand-amber group-hover:text-white transition inline-flex items-center font-heading font-bold uppercase text-sm tracking-widest">View Full Gallery <i class="fa-solid fa-arrow-right ml-2"></i></span>
                     </div>
 
                     <div class="lg:hidden absolute inset-0 flex flex-col justify-end p-5">
-                        <h3 class="text-white font-heading text-xl font-bold uppercase mb-1 drop-shadow-md">Laminate</h3>
+                        <h3 class="text-white font-heading text-xl font-black uppercase mb-1 drop-shadow-md">Laminate</h3>
                         <p class="text-brand-light text-xs mb-3 leading-snug drop-shadow line-clamp-2">Commercial-grade laminate flooring, seamless and built for high traffic.</p>
                         <span class="text-brand-amber text-xs font-heading font-bold uppercase tracking-widest inline-flex items-center">View Gallery <i class="fa-solid fa-arrow-right ml-2"></i></span>
                     </div>
@@ -495,13 +489,13 @@
                     </div>
 
                     <div class="absolute inset-0 hidden lg:flex flex-col justify-end p-10 opacity-0 lg:group-hover:opacity-100 transition-opacity duration-700 delay-100 pointer-events-none lg:group-hover:pointer-events-auto">
-                        <h3 class="font-heading text-2xl md:text-3xl font-extrabold text-white mb-4 uppercase leading-none drop-shadow-md">FLAWLESS DRYWALL<br/>FINISHING</h3>
+                        <h3 class="font-heading text-3xl md:text-4xl font-black text-white mb-4 uppercase leading-none drop-shadow-md">FLAWLESS DRYWALL<br/>FINISHING</h3>
                         <p class="text-brand-light text-sm md:text-base max-w-md mb-6 leading-relaxed drop-shadow">Expert drywall hanging, taping, and texturing. We deliver perfectly smooth walls ready for final paint, meeting the highest inspection standards.</p>
                         <span class="text-brand-amber group-hover:text-white transition inline-flex items-center font-heading font-bold uppercase text-sm tracking-widest">View Full Gallery <i class="fa-solid fa-arrow-right ml-2"></i></span>
                     </div>
 
                     <div class="lg:hidden absolute inset-0 flex flex-col justify-end p-5">
-                        <h3 class="text-white font-heading text-xl font-bold uppercase mb-1 drop-shadow-md">Drywall</h3>
+                        <h3 class="text-white font-heading text-xl font-black uppercase mb-1 drop-shadow-md">Drywall</h3>
                         <p class="text-brand-light text-xs mb-3 leading-snug drop-shadow line-clamp-2">Expert hanging, taping, and texturing for perfectly smooth walls.</p>
                         <span class="text-brand-amber text-xs font-heading font-bold uppercase tracking-widest inline-flex items-center">View Gallery <i class="fa-solid fa-arrow-right ml-2"></i></span>
                     </div>
@@ -517,13 +511,13 @@
                     </div>
 
                     <div class="absolute inset-0 hidden lg:flex flex-col justify-end p-10 opacity-0 lg:group-hover:opacity-100 transition-opacity duration-700 delay-100 pointer-events-none lg:group-hover:pointer-events-auto">
-                        <h3 class="font-heading text-2xl md:text-3xl font-extrabold text-white mb-4 uppercase leading-none drop-shadow-md">PROFESSIONAL INTERIOR<br/>& EXTERIOR PAINT</h3>
+                        <h3 class="font-heading text-3xl md:text-4xl font-black text-white mb-4 uppercase leading-none drop-shadow-md">PROFESSIONAL INTERIOR<br/>& EXTERIOR PAINT</h3>
                         <p class="text-brand-light text-sm md:text-base max-w-md mb-6 leading-relaxed drop-shadow">Meticulous commercial painting services. Our pristine application guarantees sharp lines, vibrant colors, and a flawless final finish.</p>
                         <span class="text-brand-amber group-hover:text-white transition inline-flex items-center font-heading font-bold uppercase text-sm tracking-widest">View Full Gallery <i class="fa-solid fa-arrow-right ml-2"></i></span>
                     </div>
 
                     <div class="lg:hidden absolute inset-0 flex flex-col justify-end p-5">
-                        <h3 class="text-white font-heading text-xl font-bold uppercase mb-1 drop-shadow-md">Paint</h3>
+                        <h3 class="text-white font-heading text-xl font-black uppercase mb-1 drop-shadow-md">Paint</h3>
                         <p class="text-brand-light text-xs mb-3 leading-snug drop-shadow line-clamp-2">Meticulous interior & exterior painting with a flawless final finish.</p>
                         <span class="text-brand-amber text-xs font-heading font-bold uppercase tracking-widest inline-flex items-center">View Gallery <i class="fa-solid fa-arrow-right ml-2"></i></span>
                     </div>
@@ -536,15 +530,13 @@
     <section class="py-16 sm:py-20 lg:py-24 bg-brand-navy text-white relative overflow-hidden">
         <div class="absolute top-0 right-0 -mt-20 -mr-20 w-96 h-96 bg-brand-amber rounded-full opacity-10 blur-3xl"></div>
         <div class="container mx-auto px-4 lg:px-8 relative z-10 text-center">
-            
-            <!-- Resized heading for better skimming -->
-            <h2 class="font-heading text-3xl md:text-4xl font-extrabold uppercase mb-2">WHAT CLIENTS SAY</h2>
+            <h2 class="font-heading text-3xl sm:text-4xl font-bold uppercase mb-2">WHAT CLIENTS SAY</h2>
             <p class="text-brand-amber font-heading font-bold uppercase tracking-widest text-sm mb-12">PROJECT FEEDBACK FROM ACROSS THE COUNTRY</p>
             
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5 sm:gap-6">
                 <!-- Testimonial 1 -->
                 <a href="https://www.google.com/maps/place/Seattle+MasterFix+Precision+Craftsmanship/@47.6654695,-122.3062027,805m/data=!3m2!1e3!4b1!4m6!3m5!1s0x549015c3e27be477:0xa0987c9d5cbbcc15!8m2!3d47.6654695!4d-122.3036278!16s%2Fg%2F11zwph69d1?entry=ttu&amp;g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="View Seattle MasterFix on Google Maps" class="google-review-card bg-white p-6 rounded-xl border border-gray-200 text-left hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col">
-                    <div class="flex items-center justify-between mb-4"><span class="google-g font-bold text-xl text-brand-navy">G</span><span class="text-xs text-slate-400">Project feedback</span></div>
+                    <div class="flex items-center justify-between mb-4"><span class="google-g font-bold text-xl text-slate-700">G</span><span class="text-xs text-slate-400">Project feedback</span></div>
                     <div class="flex text-brand-amber mb-4 text-sm">
                         <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                     </div>
@@ -557,7 +549,7 @@
 
                 <!-- Testimonial 2 -->
                 <a href="https://www.google.com/maps/place/Seattle+MasterFix+Precision+Craftsmanship/@47.6654695,-122.3062027,805m/data=!3m2!1e3!4b1!4m6!3m5!1s0x549015c3e27be477:0xa0987c9d5cbbcc15!8m2!3d47.6654695!4d-122.3036278!16s%2Fg%2F11zwph69d1?entry=ttu&amp;g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="View Seattle MasterFix on Google Maps" class="google-review-card bg-white p-6 rounded-xl border border-gray-200 text-left hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col">
-                    <div class="flex items-center justify-between mb-4"><span class="google-g font-bold text-xl text-brand-navy">G</span><span class="text-xs text-slate-400">Project feedback</span></div>
+                    <div class="flex items-center justify-between mb-4"><span class="google-g font-bold text-xl text-slate-700">G</span><span class="text-xs text-slate-400">Project feedback</span></div>
                     <div class="flex text-brand-amber mb-4 text-sm">
                         <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                     </div>
@@ -570,7 +562,7 @@
 
                 <!-- Testimonial 3 -->
                 <a href="https://www.google.com/maps/place/Seattle+MasterFix+Precision+Craftsmanship/@47.6654695,-122.3062027,805m/data=!3m2!1e3!4b1!4m6!3m5!1s0x549015c3e27be477:0xa0987c9d5cbbcc15!8m2!3d47.6654695!4d-122.3036278!16s%2Fg%2F11zwph69d1?entry=ttu&amp;g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="View Seattle MasterFix on Google Maps" class="google-review-card bg-white p-6 rounded-xl border border-gray-200 text-left hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col">
-                    <div class="flex items-center justify-between mb-4"><span class="google-g font-bold text-xl text-brand-navy">G</span><span class="text-xs text-slate-400">Project feedback</span></div>
+                    <div class="flex items-center justify-between mb-4"><span class="google-g font-bold text-xl text-slate-700">G</span><span class="text-xs text-slate-400">Project feedback</span></div>
                     <div class="flex text-brand-amber mb-4 text-sm">
                         <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                     </div>
@@ -583,7 +575,7 @@
 
                 <!-- Testimonial 4 -->
                 <a href="https://www.google.com/maps/place/Seattle+MasterFix+Precision+Craftsmanship/@47.6654695,-122.3062027,805m/data=!3m2!1e3!4b1!4m6!3m5!1s0x549015c3e27be477:0xa0987c9d5cbbcc15!8m2!3d47.6654695!4d-122.3036278!16s%2Fg%2F11zwph69d1?entry=ttu&amp;g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="View Seattle MasterFix on Google Maps" class="google-review-card bg-white p-6 rounded-xl border border-gray-200 text-left hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col">
-                    <div class="flex items-center justify-between mb-4"><span class="google-g font-bold text-xl text-brand-navy">G</span><span class="text-xs text-slate-400">Project feedback</span></div>
+                    <div class="flex items-center justify-between mb-4"><span class="google-g font-bold text-xl text-slate-700">G</span><span class="text-xs text-slate-400">Project feedback</span></div>
                     <div class="flex text-brand-amber mb-4 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                     <p class="text-slate-600 mb-6 leading-relaxed text-sm flex-1">“The crew was respectful of the property and very organized. The trim and finish work came out sharp, and they took care of the small details without us having to chase them.”</p>
                     <div class="border-t border-gray-100 pt-4"><p class="font-heading font-bold text-brand-navy">General contractor</p><p class="text-xs text-slate-500 font-medium mt-1">Dallas, Texas</p></div>
@@ -591,10 +583,10 @@
 
                 <!-- Testimonial 5 -->
                 <a href="https://www.google.com/maps/place/Seattle+MasterFix+Precision+Craftsmanship/@47.6654695,-122.3062027,805m/data=!3m2!1e3!4b1!4m6!3m5!1s0x549015c3e27be477:0xa0987c9d5cbbcc15!8m2!3d47.6654695!4d-122.3036278!16s%2Fg%2F11zwph69d1?entry=ttu&amp;g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" aria-label="View Seattle MasterFix on Google Maps" class="google-review-card bg-white p-6 rounded-xl border border-gray-200 text-left hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 flex flex-col">
-                    <div class="flex items-center justify-between mb-4"><span class="google-g font-bold text-xl text-brand-navy">G</span><span class="text-xs text-slate-400">Project feedback</span></div>
+                    <div class="flex items-center justify-between mb-4"><span class="google-g font-bold text-xl text-slate-700">G</span><span class="text-xs text-slate-400">Project feedback</span></div>
                     <div class="flex text-brand-amber mb-4 text-sm"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
                     <p class="text-slate-600 mb-6 leading-relaxed text-sm flex-1">“Really dependable and easy to communicate with. They worked around our schedule, kept the site tidy, and delivered exactly what we discussed. We’d gladly work with them again.”</p>
-                    <div class="border-t border-gray-100 pt-4"><p class="font-heading font-bold text-brand-navy">Property management</p><p class="text-xs text-slate-500 font-medium mt-1">Florida</p></div>
+                    <div class="border-t border-gray-100 pt-4"><p class="font-heading font-bold text-brand-navy">Property management client</p><p class="text-xs text-slate-500 font-medium mt-1">Florida</p></div>
                 </a>
             </div>
             <a href="https://www.google.com/maps/place/Seattle+MasterFix+Precision+Craftsmanship/@47.6654695,-122.3062027,805m/data=!3m2!1e3!4b1!4m6!3m5!1s0x549015c3e27be477:0xa0987c9d5cbbcc15!8m2!3d47.6654695!4d-122.3036278!16s%2Fg%2F11zwph69d1?entry=ttu&amp;g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 mt-10 text-sm font-bold text-white border-b border-white/30 pb-2 hover:text-brand-amber transition">Visit Seattle MasterFix on Google Maps <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i></a>
@@ -606,12 +598,8 @@
         <div class="container mx-auto px-4 lg:px-8">
             <div class="flex flex-col lg:flex-row gap-10 lg:gap-16 bg-white">
                 
-                <!-- Contact Info Left Side -->
                 <div class="w-full lg:w-5/12 fade-in-up">
-                    
-                    <!-- Resized header for skimmability -->
-                    <h2 class="font-heading text-3xl md:text-4xl lg:text-[2.5rem] font-extrabold uppercase text-brand-navy mb-4 leading-tight">READY TO START BUILDING?</h2>
-                    
+                    <h2 class="font-heading text-3xl sm:text-4xl lg:text-[2.75rem] font-bold uppercase text-brand-navy mb-4 leading-tight">READY TO START BUILDING?</h2>
                     <h3 class="text-lg text-brand-amber font-heading font-bold tracking-widest uppercase mb-6">YOUR FIRST STEP TOWARD A SUCCESSFUL BUILD-OUT.</h3>
                     <p class="text-slate-600 mb-10 leading-relaxed">
                         Whether you just have a rough concept or fully finalized architectural blueprints, we are ready to discuss your vision. Contact us today to secure your precise estimate.
@@ -652,9 +640,8 @@
 
                 <!-- Form Right Side -->
                 <div class="w-full lg:w-7/12 bg-brand-light p-6 sm:p-8 md:p-12 rounded-xl shadow-soft border border-gray-100 fade-in-up" style="transition-delay: 200ms;">
-                    <h3 class="font-heading text-2xl font-bold uppercase text-brand-navy mb-6 border-b border-gray-200 pb-4">TELL US A LITTLE ABOUT YOUR PROJECT</h3>
+                    <h3 class="font-heading text-xl md:text-2xl font-bold uppercase text-brand-navy mb-6 border-b border-gray-200 pb-4">TELL US A LITTLE ABOUT YOUR PROJECT</h3>
                     
-                    <!-- FORM ENDPOINT -->
                     <form action="https://formspree.io/f/xnjeedlb" method="POST" class="space-y-6">
                         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                             <div class="relative">
@@ -706,7 +693,7 @@
                 <!-- Brand Col -->
                 <div>
                     <a href="#" class="inline-block mb-6 ">
-                        <img src="SMPC-logo%20white.webp" alt="MasterFix Logo" loading="lazy" class="h-24 md:h-28 w-auto object-contain">
+                        <img src="SMPC-logo%20white.webp" alt="MasterFix Logo" loading="lazy" class="h-20 md:h-24 w-auto object-contain">
                     </a>
                     <p class="text-sm leading-relaxed mb-6 text-slate-300">MasterFix. Your trusted commercial general contractor in Seattle, specializing in high-quality build-outs, from concept to completion.</p>
                     <div class="flex space-x-4 mb-6">
